@@ -1,6 +1,6 @@
 Once you've installed the bot, you will probably most likely want to do some post-setup.
 
-## Setting up a VTuber/PNGtuber:
+## Setting up a VTuber/PNGtuber
 You will want to have the following for best results:
 * Any VTuber/PNGTuber software or anything that is capable to reacting to a specific audio device, or if your streaming software supports image reactions with audio, that could work as well. I personally use [Veadotube-mini](https://olmewe.itch.io/veadotube-mini), but you can pretty much use most softwares.
 * Any Virtual audio device software, or an spare audio device that does not pick up any audio itself without audio being manually routed in. I personally use [VB-audio](https://vb-audio.com/Cable/).
