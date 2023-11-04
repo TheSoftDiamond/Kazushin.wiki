@@ -9,6 +9,10 @@ On your operating system, you may need to change which audio device the VLC Medi
 
 Make sure to have it on its own audio device, otherwise any other separate audio that comes in may activate the vtuber/pngtuber avatar falsely as if it was talking.
 
-## Changing AI's Voice:
+## Changing AI's Voice
 
 Refer to [here](https://github.com/TheSoftDiamond/Kazushin/wiki/Changing-Voices) for more information on how to change voices.
+
+## Setting up the Prompt
+
+This is the fun part that allows you to determine how the bot should act when it replies. It can also be used to put information in that the bot should know (such as stream schedules, who you are, etc.). Generally speaking, your prompt should be as short as possible but still get the information you want across.
