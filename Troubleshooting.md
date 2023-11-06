@@ -4,5 +4,6 @@ This page contains some troubleshooting methods for some various situations or e
 If your system does not have pip recognized as a command, you will get a message like the following below in an command line:
 ```python
 'pip' is not recognized as an internal or external command,
-operable program or batch file.```
+operable program or batch file.
+```
 
