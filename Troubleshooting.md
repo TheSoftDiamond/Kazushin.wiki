@@ -7,3 +7,9 @@ If your system does not have pip recognized as a command, you will get a message
 operable program or batch file.
 ```
 
+This means you do not have pip installed, go [here](https://pip.pypa.io/en/stable/installation/) for instructions on how to fix that.
+
+## LibVLC.dll not found
+
+Uninstall VLC Media Player and reinstall it
+
