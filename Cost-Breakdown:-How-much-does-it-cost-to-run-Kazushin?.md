@@ -1,6 +1,6 @@
 # TL;DR
 
-The short answer is that it depends on how factors such as: how many people use it, how often your AI is ran, and any in place cooldowns that you have set, whether or not you need more context, how much conversations you want the bot to remember, and whether or not you need more recent info (GPT 4). See below for my attempt to breakdown this complicated subject and why I can't give a straight answer on how much it costs. Roughly, it should cost a few cents at ideal amounts of usage under average conditions.
+The short answer is that it depends on how factors such as: how many people use it, how often your AI is ran, and any in place cooldowns that you have set, whether or not you need more context, how much conversations you want the bot to remember, and whether or not you need more recent info (GPT 4). See below for my attempt to breakdown this complicated subject and why I can't give a straight answer on how much it costs.
 
 As for the the long answer, it still varies on the cost from instance to instance, and is impossible for me to calculate. we must first understand what a token is and how it is calculated. For that, a token is described as a piece of a word. A token generally corresponds to around 4 text characters for common English text. I.e. 1000 tokens equals around 750 words. OpenAI calculates their prices for their models by the 1000 tokens. Please note that this is only an estimate as token counts can vary, even with the same amount of characters of text in an input/output. 
 
@@ -45,7 +45,9 @@ So assuming the bot is ran once (assuming a hypothetical maximum for the input a
 As the bot starts to fill its conversation limits (again assuming a hypothetical maximum for the input and outputs given our example):
 218 Prompt at input costs + 5 * (145 Input + 12 tokens) at input costs + 5 * (210 Stored Output Message tokens + 11 Tokens) + 5 * (210 tokens for a max output @ output costs), should yield around $0.0042.
 
-So all in all, it's not easy to calculate, and I'm sure I may have messed up my calculations trying to calculate an impossible task.
+***
+
+So all in all, it's not easy to calculate, and I'm sure I may have messed up my calculations trying to calculate an impossible task. But generally speaking, expect anywhere from a few cents to a few dollars per month, as it depends on your exact setup and limits set in your OpenAI account.
 
 
 
