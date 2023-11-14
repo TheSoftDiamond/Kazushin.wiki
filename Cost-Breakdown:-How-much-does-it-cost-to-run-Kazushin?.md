@@ -40,10 +40,10 @@ Output Costs: **Bots Outputted Message Token amount at @ .0020/1K tokens**.
 As you can see, describing the bot's costs is a very complicated matter and depends on the several factors listed above at the beginning of this page.
 
 So assuming the bot is ran once (assuming a hypothetical maximum for the input and outputs given our example):
-218 Prompt at input costs + (145 Input + 12 tokens) at input costs + (210 tokens for a max output @ output costs), we should expect a cost of about $0.0008.
+218 Prompt at input costs + (145 Input + 12 tokens) at input costs + (210 tokens for a max output @ output costs), we should expect a cost of about $0.0008 (~$0.01 per GPT4).
 
 As the bot starts to fill its conversation limits (again assuming a hypothetical maximum for the input and outputs given our example):
-218 Prompt at input costs + 5 * (145 Input + 12 tokens) at input costs + 5 * (210 Stored Output Message tokens + 11 Tokens) + 5 * (210 tokens for a max output @ output costs), should yield around $0.0042.
+218 Prompt at input costs + 5 * (145 Input + 12 tokens) at input costs + 5 * (210 Stored Output Message tokens + 11 Tokens) + 5 * (210 tokens for a max output @ output costs), should yield around $0.0042 ($0.0526 for GPT4).
 
 ***
 
